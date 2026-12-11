@@ -1,0 +1,1 @@
+import{O as n}from"./index-KvCfLGAA.js";function r(){const e=n();return t=>e.date(t,{day:"numeric",month:"short",year:"numeric"})}function a(){const e=r();return t=>/^\d{4}-\d{2}-\d{2}$/.test(t)?e(new Date(`${t}T12:00:00`)):t}export{a as u};
